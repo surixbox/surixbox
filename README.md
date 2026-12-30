@@ -25,12 +25,25 @@
 - 🛠️ Primary stack: **React, TypeScript, JavaScript, Python, Django REST Framework, PostgreSQL, REST APIs**
 - 🧩 Also comfortable with: **Angular (fundamentals), Tailwind CSS, Firebase, MySQL, SQLite**
 - 🤝 Open to collaborating on **React, Django REST Framework, and open-source frontend tooling**
-- 🌱 Currently learning: **NestJS, Docker, AWS, and system design**
+- 🌱 Currently expanding my backend skills through MERN Stack development, TypeScript, authentication, and REST API development.
 - 🎓 B.E. Computer Science & Engineering, CGPA **8.0**
 - 🎬 Beyond development, I create visual content through **videography and video editing** using **DaVinci Resolve, CapCut, and Adobe Premiere Pro**, while using **Figma, Photoshop, and Lightroom** for UI design and photo editing. — a real second toolkit, not just a hobby line
 - 💬 Ask me about React, Django REST Framework, PostgreSQL, or how I shaved 30% off an invoicing pipeline
 
 <br/>
+
+## 🎓 Certifications
+
+- Python Programming — IIT Madras
+- Internet of Things (IoT) — IIT Madras
+
+## 💡 What I Bring
+
+- Building responsive frontend applications with React and TypeScript.
+- Developing REST APIs using Python, Django REST Framework, and Node.js.
+- Implementing authentication, authorization, and role-based access control.
+- Working with relational and NoSQL databases.
+- Turning manual business workflows into efficient web applications.
 
 ## 🚀 Featured Builds
 
@@ -38,7 +51,7 @@
 <tr>
 <td width="50%">
 
-**⚡ TechFifo Billing System** — 🏢 Internship
+**⚡ TechFifo Billing System** — 🏢 Internship Project
 `React` `Django REST Framework` `html2pdf.js`
 
 Multi-client billing platform handling GST calculation and print-safe multi-page PDF invoices — the same system behind the ~40%/~30% efficiency gains above.
@@ -46,7 +59,7 @@ Multi-client billing platform handling GST calculation and print-safe multi-page
 </td>
 <td width="50%">
 
-**🏋️ Gym Management System** — 🚧 Personal Project
+**🏋️ Gym Management System** — 🏢 Internship Project
 `React + Vite` `Tailwind` `DRF` `Firebase`
 
 Dual-panel admin system (Maintainer + Superadmin) with real-time Firebase push notifications across active member sessions.
@@ -64,7 +77,7 @@ Full-stack itinerary planner across 20+ destinations, with an admin panel suppor
 </td>
 <td width="50%">
 
-**📚 Student Record Manager** — 🏢 Internship
+**📚 Student Record Manager** — 🏢 Internship Project
 `Angular` `NestJS` `PostgreSQL` `TypeScript`
 
 End-to-end CRUD system across 500+ student records — built while learning NestJS on the job, end-to-end in TypeScript.
